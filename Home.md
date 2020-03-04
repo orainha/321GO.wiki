@@ -1,1 +1,9 @@
-Welcome to the 321GO wiki!
+# Operating Flow
+
+### Server
+![Server Scheme](/images/servidor.png)
+
+### Client
+![Client Scheme](/images/cliente.png)
+
+
